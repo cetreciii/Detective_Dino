@@ -1,4 +1,4 @@
-# 🦖 Detective Dino — Noir Mysteries. Cold Blood.
+# 🦖 Detective Dino
 
 <p align="center">
   <img src="assets/icon.png" width="128" />
@@ -44,8 +44,8 @@ Using the power of **Apple Intelligence**, the game generates complex, multi-pha
 
 ## 🛠️ How it Works
 
-1. **Setup**: Choose your setting — from a stormy winter night in the 1940s to a foggy autumn morning.
-2. **Generate**: The on-device AI drafts a "Blueprint" including the crime, the victim, and the facts.
+1. **Setup**: Choose your setting: from a stormy winter night in the 1940s to a foggy autumn morning.
+2. **Generate**: The on-device AI drafts a "blueprint" including the crime, the victim, and the facts.
 3. **Investigate**: Read the crime scene description and three "Trustworthy Facts" established by the officers.
 4. **Interrogate**: Review the testimonies of three suspects. Two are telling the truth; one is lying by contradicting a known fact.
 5. **Solve**: Accuse the suspect who lied. Correct deductions earn you points toward your next badge level.
